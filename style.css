@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #f5f8fc;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+nav a {
+    margin-right: 16px;
+    color: #1d4ed8;
+}
+
+h1 {
+    color: #1e3a8a;
+}
+
+h2 {
+    color: #0f766e;
+}
